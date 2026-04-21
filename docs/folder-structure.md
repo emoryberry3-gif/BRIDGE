@@ -1,0 +1,42 @@
+# Recommended Folder Structure
+
+```
+BRIDGE/
+  apps/
+    mobile/
+      App.tsx
+      src/
+        screens/
+        components/
+        services/
+        navigation/
+    admin/
+      src/
+        app/
+        components/
+        lib/
+    backend/
+      src/
+        modules/
+          auth/
+          users/
+          events/
+          rsvp/
+          attendance/
+          chat/
+          notes/
+          announcements/
+        common/
+          middleware/
+          types/
+          utils/
+        realtime/
+  packages/
+    shared/
+      src/
+  docs/
+    architecture.md
+    database-schema.sql
+    api-routes.md
+    mvp-roadmap.md
+```
